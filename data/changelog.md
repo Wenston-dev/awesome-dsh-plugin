@@ -1,36 +1,12 @@
-# Changelog — 2026-11-29
+# Changelog — 2026-11-30
 
-- **Added: 570**
-  - 0131kikimy/dsh-ima
-  - 01men/DeptAI-UI-DSH
-  - 0x5446/rowel
-  - 1015677515/dsh-prompt-ErrorNotes-desk
-  - 1317209322/qwen-image-skill
-  - 1373700184/dsh-subagent
-  - 1499501762/dsh-thunderbird
-  - 16512354554/dsh-chat-navigator
-  - 165890/dsh-claude-code-desktop-theme
-  - 1998moye/dsh-plugin-usage
-  - 1Lany2a/dsh-post-owner
-  - 2019wakeup/dsh-reader
-  - 2515423068/dsh-dock
-  - 2849236173/tiered-compaction
-  - 439436269-ctrl/dsh-zspace
-  - 499596849-jpg/dsh-arc-hub
-  - 54nanmiao/dsh-peak-reminder
-  - 566001/dsh-wrapup-guard
-  - 66rapper/dsh-model-auto-enricher
-  - 6aemi/dsh-mcp-admin
-  - 9931666/dsh-plugin-TreeRouteKB
-  - AFunDog/dsh-sidebar-git-graph
-  - AIMentalModel/dsh-jaz
-  - AIcivilization/dsh-her
-  - AKS1st/dsh-archived-conversations
-  - ALIve114514awa/dsh-prompt-optimizer
-  - AlLHHH/dsh-perf-boost
-  - Alamanes/dsh-dignity-guard
-  - Alexander390370/dsh-multi-model-orchestration
-  - Alexliwenhao/ai-shell-desktop
-  - … and 540 more
+- **Added: 7**
+  - 4Qi4/dsh-plugin-chatfor
+  - EveningStudy/verre
+  - KouzakiUmi/dsh-google-one
+  - charonX/dsh-plugins
+  - elaina-agi/dsh-plugin-update-doctor
+  - llifco/dsh-plugin-reverse-proxy
+  - uuuuuia/dsh-plugin-palette
 
 - **Removed: 0**
