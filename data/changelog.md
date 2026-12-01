@@ -1,12 +1,21 @@
-# Changelog — 2026-11-30
+# Changelog — 2026-12-01
 
-- **Added: 7**
-  - 4Qi4/dsh-plugin-chatfor
-  - EveningStudy/verre
-  - KouzakiUmi/dsh-google-one
-  - charonX/dsh-plugins
-  - elaina-agi/dsh-plugin-update-doctor
-  - llifco/dsh-plugin-reverse-proxy
-  - uuuuuia/dsh-plugin-palette
+- **Added: 16**
+  - 6starlong/dsh-plugins
+  - Alohazzz/dy-dsh-plugin
+  - ChisaAlter/Wisle
+  - Dushiqi1987/dsh-sweeper
+  - Dynesshely/dsh-plugin-endurance
+  - PerryLink/dsh-plugin-ci
+  - SkyWingDN/dsh-fairy-zzz
+  - bekov001/dsh-android
+  - c137650/dsh-plugin-sections
+  - dannndouglas/dsh-antigravity-acp
+  - hestudio-community/dsh-plugin-onenote
+  - mantou132/dsh-plugin-agentdeck
+  - netease-youdao/LobsterAI
+  - oxmumu3/dsh-plugin-lessons
+  - renjiegod/godbot
+  - silent-QAQ/dsh-plugins-mcserver-manger
 
 - **Removed: 0**
