@@ -1,21 +1,19 @@
-# Changelog — 2026-12-01
+# Changelog — 2026-12-03
 
-- **Added: 16**
-  - 6starlong/dsh-plugins
-  - Alohazzz/dy-dsh-plugin
-  - ChisaAlter/Wisle
-  - Dushiqi1987/dsh-sweeper
-  - Dynesshely/dsh-plugin-endurance
-  - PerryLink/dsh-plugin-ci
-  - SkyWingDN/dsh-fairy-zzz
-  - bekov001/dsh-android
-  - c137650/dsh-plugin-sections
-  - dannndouglas/dsh-antigravity-acp
-  - hestudio-community/dsh-plugin-onenote
-  - mantou132/dsh-plugin-agentdeck
-  - netease-youdao/LobsterAI
-  - oxmumu3/dsh-plugin-lessons
-  - renjiegod/godbot
-  - silent-QAQ/dsh-plugins-mcserver-manger
+- **Added: 14**
+  - KaneD985/dsh-plugin-clm
+  - Lex669/LumericalFDTD-skill
+  - Lniosy/grok-bot-relay
+  - Offgrid-Research/awesome-abliterated-models
+  - Phuket4189/dsh-plugin-pojia-pack
+  - QuoteMem/QuoteMem
+  - angelomadara/dsh-plugin-jira
+  - deemo0666/pallas-agent
+  - getnese/dsh-plugin-github
+  - orca-zhang/filens
+  - wm-1688/dsh-workbench
+  - ygunoil/dsh-plugins
+  - yincongcyincong/VA
+  - yjwffgsfm/dsh-plugin
 
 - **Removed: 0**
