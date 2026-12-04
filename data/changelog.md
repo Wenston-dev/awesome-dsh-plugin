@@ -1,19 +1,19 @@
-# Changelog — 2026-12-03
+# Changelog — 2026-12-04
 
 - **Added: 14**
-  - KaneD985/dsh-plugin-clm
-  - Lex669/LumericalFDTD-skill
-  - Lniosy/grok-bot-relay
-  - Offgrid-Research/awesome-abliterated-models
-  - Phuket4189/dsh-plugin-pojia-pack
-  - QuoteMem/QuoteMem
-  - angelomadara/dsh-plugin-jira
-  - deemo0666/pallas-agent
-  - getnese/dsh-plugin-github
-  - orca-zhang/filens
-  - wm-1688/dsh-workbench
-  - ygunoil/dsh-plugins
-  - yincongcyincong/VA
-  - yjwffgsfm/dsh-plugin
+  - ChenXY-dev/dsh-web-remote
+  - LittleChenLiya/teamlead
+  - LumioGames/LGUI
+  - LumioGames/LumioAgentSpec
+  - Researchzy/Researchzy-academic-skills
+  - YaoQC-Ai/dsh-temporal-memory
+  - ashuai365/dsh-plugin-boss-radar
+  - dsh-plugin-collection/dsh-group-status
+  - lqshow/dsh-wechat-studio
+  - overflow7782/dsh-plugin-novel-reader
+  - pscly/dsh-sub2api
+  - southcul/demian-trade-suite-dsh-plugin
+  - superj0107/dsh-pojia
+  - winston003/dsh-plugin-still-in-business
 
 - **Removed: 0**
