@@ -1,36 +1,14 @@
-# Changelog — 2026-12-06
+# Changelog — 2026-12-07
 
-- **Added: 661**
-  - 01NGVI-QINGYI/no-ai-style
-  - 0xRabit/dsh-crypto-portfolio
-  - 123zhanjie/memory-sky
-  - 1274623767/dsh-workspace-open
-  - 2132774831/dsh-memory-plugin
-  - 2189166478-bot/dsh-zh-cn
-  - 2424830124/dsh-model-picker
-  - 2424830124/dsh-workbuddy
-  - 27Synthesis/dsh-companion-one
-  - 3546514206/dsh-qdrant
-  - 3likofj/dsh-anagenesis
-  - 4353633qwe/dsh-weibo-dive
-  - 439436269-ctrl/zspace-dsh
-  - 499596849-jpg/arcdream-hub
-  - 666bee/dsh-gloss
-  - 904915452/dsh-keyboard-shortcuts
-  - 929nz6jshw-spec/DeepSeekHarness
-  - 9840333w/dsh-file-tracker
-  - AGSQ11/dsh-ai-council
-  - AIRPhoon/dsh-construction-site
-  - ARSI-LAB/agentbundle
-  - ASAKAFENG/dsh-paper-tutor
-  - ATRI072121/DSH-forAndroid
-  - Ackow/dsh-usage
-  - AfanSama/dsh-launcher
-  - Afeng-ovo/dsh-memory-lens
-  - AkviliAR26710/dsh-lossless-context
-  - AlanZhaofeng/dsh-bili-downloader
-  - AlbinZhu/dsh.nvim
-  - AlloyPlane/gitguard
-  - … and 631 more
+- **Added: 9**
+  - Mithrandir-s/dsh-plugin-bupt-math-tutor
+  - Primordial-Order/dsh-tianshu-tui
+  - aa2246740/dsh-slidestudio
+  - hffjjfjfqcxkxjxj-glitch/laowang-pojia
+  - jihe520/agent-graph
+  - moonoops/dsh-super-agent-droy
+  - qianyu0620/Privacy-Policy-Checker
+  - wynneceles/ai-boot-animations
+  - wzmstudio/dsh-comsol
 
 - **Removed: 0**
