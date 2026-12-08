@@ -1,14 +1,15 @@
-# Changelog — 2026-12-07
+# Changelog — 2026-12-08
 
-- **Added: 9**
-  - Mithrandir-s/dsh-plugin-bupt-math-tutor
-  - Primordial-Order/dsh-tianshu-tui
-  - aa2246740/dsh-slidestudio
-  - hffjjfjfqcxkxjxj-glitch/laowang-pojia
-  - jihe520/agent-graph
-  - moonoops/dsh-super-agent-droy
-  - qianyu0620/Privacy-Policy-Checker
-  - wynneceles/ai-boot-animations
-  - wzmstudio/dsh-comsol
+- **Added: 10**
+  - 2778277877778/dsh-plugins
+  - Fanqi89/dsh-safe-anything
+  - HilbertQiu/dsh-plugins
+  - MaxFantastic/dsh-plugins
+  - cc11235/dsh-plugins-updater
+  - haidao128/dsh-plugin-
+  - qmsu/dsh-plugin-generator
+  - regrevia/Oxrail
+  - williamjinq/cetus
+  - yangyi-student/dsh-plugin-muse2api-media
 
 - **Removed: 0**
