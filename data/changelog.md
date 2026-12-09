@@ -1,15 +1,14 @@
-# Changelog — 2026-12-08
+# Changelog — 2026-12-09
 
-- **Added: 10**
-  - 2778277877778/dsh-plugins
-  - Fanqi89/dsh-safe-anything
-  - HilbertQiu/dsh-plugins
-  - MaxFantastic/dsh-plugins
-  - cc11235/dsh-plugins-updater
-  - haidao128/dsh-plugin-
-  - qmsu/dsh-plugin-generator
-  - regrevia/Oxrail
-  - williamjinq/cetus
-  - yangyi-student/dsh-plugin-muse2api-media
+- **Added: 9**
+  - AR-26710-1/dsh-plugin-scu-urp
+  - Inupedia/diagram-design-cn
+  - KinneeeyQAQ/dsh-plugins
+  - ZjzMisaka/dsh-meeting
+  - byteuser1977/ColaMD-themes
+  - frederico-kluser/dsh-plugin-btw
+  - libin199395-arch/dsh-plugin-solution
+  - openclaw-xian/dsh-plugin-pdd-ego
+  - zijiu123/dsh-plugin-knowledge-tutor
 
 - **Removed: 0**
