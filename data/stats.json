@@ -1,31 +1,31 @@
 {
- "total": 15412,
- "updated": "2026-12-09T15:54:16+00:00",
+ "total": 15424,
+ "updated": "2026-12-10T17:39:10+00:00",
  "by_category": {
-  "agents": 3359,
-  "ui": 4045,
-  "dev": 1535,
+  "agents": 3361,
+  "ui": 4047,
+  "dev": 1538,
   "eco": 262,
   "web": 523,
-  "sessions": 1092,
-  "other": 2999,
+  "sessions": 1093,
+  "other": 3002,
   "knowledge": 334,
   "media": 301,
   "fun": 174,
   "integrations": 276,
-  "util": 512
+  "util": 513
  },
  "by_language": {
   "TypeScript": 4361,
   "Go": 81,
-  "Python": 890,
-  "JavaScript": 8771,
+  "Python": 892,
+  "JavaScript": 8780,
   "Rust": 172,
   "HTML": 153,
-  "None": 380,
+  "None": 381,
   "Shell": 99,
   "Vue": 7,
-  "C#": 99,
+  "C#": 98,
   "Kotlin": 37,
   "PowerShell": 163,
   "C++": 15,
@@ -51,7 +51,7 @@
   "Dart": 8,
   "Lean": 2,
   "Typst": 1,
-  "GDScript": 2,
+  "GDScript": 3,
   "MoonBit": 1,
   "Objective-C": 3,
   "Slint": 1,
@@ -59,5 +59,5 @@
   "TeX": 1,
   "GLSL": 1
  },
- "tag_only": 927
+ "tag_only": 928
 }
