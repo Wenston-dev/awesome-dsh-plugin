@@ -1,17 +1,11 @@
-# Changelog — 2026-12-10
+# Changelog — 2026-12-11
 
-- **Added: 12**
-  - 1220XXX/dsh-pluging
-  - Dataojitori/horon
-  - Lochad2006/dsh-plugin-fenggu
-  - Lorangeve/dsh-plugins
-  - Lornatang/dsh-plugin
-  - Snailclimb/xg-dsh-picks
-  - cc1104666/dsh-plugins
-  - hanwu-git/dsh-plugins
-  - hhd-yry/DSH-plugin
-  - marine1mba/dsh-plugin-circuit
-  - pugyy/dxkjailbreak
-  - yuwang/dsh-plugins-reload
+- **Added: 6**
+  - AIcivilization/dsh-checkin-all
+  - PersistentJZH/dsh-memory-bond
+  - WilShi/dsh-plugin-inspiration-workbench
+  - juliiiiiiiu/my-cozy-dsh
+  - siyuan-note/siyuan-dsh-plugin
+  - yancanny/dsh-plugin-melete
 
 - **Removed: 0**
