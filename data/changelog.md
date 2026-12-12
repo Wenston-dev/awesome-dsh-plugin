@@ -1,11 +1,10 @@
-# Changelog — 2026-12-11
+# Changelog — 2026-12-12
 
-- **Added: 6**
-  - AIcivilization/dsh-checkin-all
-  - PersistentJZH/dsh-memory-bond
-  - WilShi/dsh-plugin-inspiration-workbench
-  - juliiiiiiiu/my-cozy-dsh
-  - siyuan-note/siyuan-dsh-plugin
-  - yancanny/dsh-plugin-melete
+- **Added: 5**
+  - FtShare-Lab/SuperKLine
+  - JayceHuang/dsh-hxm-bdmx
+  - aureth-labs/dsh-aurabot
+  - hust-open-atom-club/dsh-plugin-atomgit-cli
+  - ste1lifex/dsh-fam-pet
 
 - **Removed: 0**
