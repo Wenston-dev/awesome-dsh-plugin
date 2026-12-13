@@ -1,10 +1,36 @@
-# Changelog — 2026-12-12
+# Changelog — 2026-12-13
 
-- **Added: 5**
-  - FtShare-Lab/SuperKLine
-  - JayceHuang/dsh-hxm-bdmx
-  - aureth-labs/dsh-aurabot
-  - hust-open-atom-club/dsh-plugin-atomgit-cli
-  - ste1lifex/dsh-fam-pet
+- **Added: 583**
+  - 0131kikimy/dsh-collect
+  - 0231071/llm-as-a-verifier
+  - 0neKbyte/dsh-approval-assistant_0neKbyte
+  - 1024483906-pixel/dsh-novel-reader
+  - 1314521gjy/dsh-wujie-canvas
+  - 1315577677/dsh-dot-plugin
+  - 18518182595-cell/dsh-prompt-workshop
+  - 1Jaron/dsh-tongji-agi
+  - 1a125/dsh-bili-chat-whale
+  - 20dice-0023/dsh-sonar-boot
+  - 2307918080lmx-lang/dsh-cover-studio
+  - 2710586329/dsh-qq
+  - 3418244301q-star/dsh-session-log-upload
+  - 3438278672-ops/dsh-lab
+  - 54dsb1/dsh-stream-agent
+  - 595708049/dsh-session-purger
+  - 7starsseeker/dsh-fact-check
+  - 879745uhjun/dsh-running-sessions
+  - 96bearli/dsh-cloudflared-manager
+  - AGQXA/dsh-go-whale-widget-gqxported
+  - AcuteSZW/dsh-purge-pro
+  - AcuteSZW/dsh-rea-pro
+  - AlLHHH/dsh-skill-palette
+  - Alice-Marx/dsh-boot-animation
+  - Alice-Marx/dsh-fixed-port-bridge
+  - Alone-show/dsh-quick-keys
+  - AnakinCao/dsh-chat-width
+  - Anarcadia/chuanban-dsh-theme
+  - Angela-lwh/dsh-archive-purge
+  - Anrylin/dsh-go-ios
+  - … and 553 more
 
 - **Removed: 0**
