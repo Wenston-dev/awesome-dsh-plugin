@@ -1,36 +1,12 @@
-# Changelog — 2026-12-13
+# Changelog — 2026-12-14
 
-- **Added: 583**
-  - 0131kikimy/dsh-collect
-  - 0231071/llm-as-a-verifier
-  - 0neKbyte/dsh-approval-assistant_0neKbyte
-  - 1024483906-pixel/dsh-novel-reader
-  - 1314521gjy/dsh-wujie-canvas
-  - 1315577677/dsh-dot-plugin
-  - 18518182595-cell/dsh-prompt-workshop
-  - 1Jaron/dsh-tongji-agi
-  - 1a125/dsh-bili-chat-whale
-  - 20dice-0023/dsh-sonar-boot
-  - 2307918080lmx-lang/dsh-cover-studio
-  - 2710586329/dsh-qq
-  - 3418244301q-star/dsh-session-log-upload
-  - 3438278672-ops/dsh-lab
-  - 54dsb1/dsh-stream-agent
-  - 595708049/dsh-session-purger
-  - 7starsseeker/dsh-fact-check
-  - 879745uhjun/dsh-running-sessions
-  - 96bearli/dsh-cloudflared-manager
-  - AGQXA/dsh-go-whale-widget-gqxported
-  - AcuteSZW/dsh-purge-pro
-  - AcuteSZW/dsh-rea-pro
-  - AlLHHH/dsh-skill-palette
-  - Alice-Marx/dsh-boot-animation
-  - Alice-Marx/dsh-fixed-port-bridge
-  - Alone-show/dsh-quick-keys
-  - AnakinCao/dsh-chat-width
-  - Anarcadia/chuanban-dsh-theme
-  - Angela-lwh/dsh-archive-purge
-  - Anrylin/dsh-go-ios
-  - … and 553 more
+- **Added: 7**
+  - Chip-G0202/PaperEcho
+  - KNGLOKIKO/dsh-plugin-approval-zh
+  - LetDshGreatAgain/dsh-plugin-scout
+  - cjjchina3088191870-sudo/dsh-plugin-miku-theme
+  - hermes-labs-ai/lintlang
+  - lihei0042-cmyk/dsh-plugins
+  - zaki-zeyi/dsh-follow
 
 - **Removed: 0**
