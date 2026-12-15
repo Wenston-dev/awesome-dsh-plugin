@@ -1,12 +1,12 @@
-# Changelog — 2026-12-14
+# Changelog — 2026-12-15
 
 - **Added: 7**
-  - Chip-G0202/PaperEcho
-  - KNGLOKIKO/dsh-plugin-approval-zh
-  - LetDshGreatAgain/dsh-plugin-scout
-  - cjjchina3088191870-sudo/dsh-plugin-miku-theme
-  - hermes-labs-ai/lintlang
-  - lihei0042-cmyk/dsh-plugins
-  - zaki-zeyi/dsh-follow
+  - 3shisan3/dsh-plugin-model-deck
+  - Kkeith32437/dsh-Plugin
+  - Wooooooooood/ai-fiction-writer
+  - Yunado/dsh-local-qol
+  - hffjjfjfqcxkxjxj-glitch/laowu-pojia
+  - kant799/dsh-plugin-tuzi-image
+  - wk4lt/DSH-Plugins
 
 - **Removed: 0**

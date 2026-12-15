@@ -1,28 +1,28 @@
 {
- "total": 16025,
- "updated": "2026-12-14T18:24:24+00:00",
+ "total": 16032,
+ "updated": "2026-12-15T22:33:28+00:00",
  "by_category": {
-  "agents": 3499,
-  "ui": 4187,
-  "dev": 1594,
+  "agents": 3500,
+  "ui": 4188,
+  "dev": 1593,
   "eco": 275,
   "web": 539,
   "sessions": 1150,
-  "other": 3100,
+  "other": 3105,
   "knowledge": 357,
-  "media": 319,
+  "media": 320,
   "fun": 184,
   "integrations": 290,
   "util": 531
  },
  "by_language": {
-  "TypeScript": 4472,
+  "TypeScript": 4475,
   "Go": 83,
-  "Python": 940,
-  "JavaScript": 9186,
+  "Python": 942,
+  "JavaScript": 9190,
   "Rust": 174,
   "HTML": 155,
-  "None": 394,
+  "None": 393,
   "Shell": 107,
   "Vue": 7,
   "C#": 101,
@@ -32,7 +32,7 @@
   "CSS": 30,
   "Swift": 59,
   "Java": 30,
-  "C": 10,
+  "C": 9,
   "Dockerfile": 1,
   "Roff": 1,
   "SCSS": 1,
@@ -58,5 +58,5 @@
   "TeX": 1,
   "GLSL": 1
  },
- "tag_only": 967
+ "tag_only": 968
 }
