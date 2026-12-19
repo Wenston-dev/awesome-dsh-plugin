@@ -1,19 +1,15 @@
-# Changelog — 2026-12-18
+# Changelog — 2026-12-19
 
-- **Added: 14**
-  - Buggist/dsh-context-toolkit
-  - Santoshs2000/reason-studios-reason-13-intro
-  - Sven-LI-sankyuu/QRS
-  - UltimateJob/dsh-xixi-bot
-  - aDarkMaker/DSH_PLUGIN
-  - angel291592/dsh-myintent
-  - beacon-ai-labs/dsh-explore
-  - howtomakeaname/dsh-cua-turbo
-  - masic123/dsh-plugins
-  - online0618/dsh-plugin-balance-titlebar
-  - winlin926/dsh-carry
-  - yushang999/DSH-YS-pojia
-  - yyquiet/mothership-dsh-plugins
-  - zongmanqiu/dsh-plugins
+- **Added: 10**
+  - 520cxj/dsh-open
+  - Ebony-Vinyl/ofm-extensions
+  - PerryLink/dsh-plugin-index
+  - Zove-try/dsh-plugin-zove-poses
+  - baike9527/dsh-plugin-lemo-opuscar
+  - gtt116/enikk
+  - huazetan/dsh-plugin
+  - misakadengdeng/DSH-Parallax
+  - modelgo/dsh-modelgo-provider
+  - so1lab/so1_dafeiyu
 
 - **Removed: 0**
