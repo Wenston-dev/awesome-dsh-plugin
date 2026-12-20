@@ -1,15 +1,36 @@
-# Changelog — 2026-12-19
+# Changelog — 2026-12-20
 
-- **Added: 10**
-  - 520cxj/dsh-open
-  - Ebony-Vinyl/ofm-extensions
-  - PerryLink/dsh-plugin-index
-  - Zove-try/dsh-plugin-zove-poses
-  - baike9527/dsh-plugin-lemo-opuscar
-  - gtt116/enikk
-  - huazetan/dsh-plugin
-  - misakadengdeng/DSH-Parallax
-  - modelgo/dsh-modelgo-provider
-  - so1lab/so1_dafeiyu
+- **Added: 390**
+  - 097794/dsh-subagent-model-notes
+  - 0x2fovo/dsh-ccx
+  - 0x33a/dsh-autofill-model-metadata
+  - 2092372408-pixel/dsh-roadmap-board
+  - 314857493/dsh-desktop
+  - 3dgiordano/agent-plugins
+  - 745403lkh/dsh-ai-browser
+  - 7gzgn/dsh-gui-guard
+  - 86cloudyun-afk/dsh-gungnir
+  - ASUKAq01/dsh-background-image
+  - Adachi-Hougetsu/dsh-api-tools
+  - Alexander390370/dsh-laya-mcp
+  - Amir-Keshtkar/deepseek-harness-peak-reminder
+  - AshenSeeker/dsh-mind
+  - AsterLuo/FreeModelHub
+  - Azusa-299/dsh-ba-click-fx
+  - Basspoom/dsh-nextline
+  - Blueteemo/dsh-smart-namer
+  - Bozheng-Li/dsh-Wechat-Agent
+  - Brian-dai694/dsh-video-studio
+  - CSAHuan/dsh-klbq
+  - CaptainBetter/STM32Helper
+  - Chaosheng-yiwc/qvasp-skill
+  - ChenChen913/dsh-security-doctor
+  - ChisaAlter/dsh-pad
+  - Cluodwaters/dsh-paper-workbench
+  - Codefromshell/dsh-sifter
+  - Constantine-mty/dsh-chemical-structure-editor
+  - CoolChen999/dsh-plugin-photoshop
+  - DDDMUC/dsh-preset-workbench
+  - … and 360 more
 
 - **Removed: 0**
