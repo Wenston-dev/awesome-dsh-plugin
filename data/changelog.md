@@ -1,17 +1,21 @@
-# Changelog — 2026-12-21
+# Changelog — 2026-12-22
 
-- **Added: 12**
-  - AliceArchiveX/CausalElastic-750B
-  - GaoZ1en/dsh-plugins
-  - anfreshman/dsh-skydive
-  - cwycwy31/plugin-usage-monitor
-  - dream-num/officelab
-  - happySong66/dsh-plugin
-  - hjxcloud-tech/dsh-harness
-  - jingyi0605/dsh-more-agents
-  - rogers-kain/cn-frontier
-  - shushengxingke/dsh-plugin-zhibi-zhuzhang
-  - zhiyi799/dsh-plugin-sentry
-  - zl0125/dsh-plugin-relay-room
+- **Added: 16**
+  - 3parr0w/dsh-plugins
+  - 8cheh/dsh-medit
+  - PerryLink/dsh-plugin-devtools-archive
+  - TKY-27/gemini-web-bridge
+  - ZakeryZhu/Agent-for-Research
+  - binkljinokef/rea
+  - iffiX/neutrino
+  - lzx6133-cloud-all/dsh-skydive-win
+  - metal-huang/dsh-plugin-toolchain
+  - pscly/dsh-plugin-cli
+  - the1here2me/dsh-plugins
+  - vharness/veriDSH
+  - yistar04/dsh-chatgpt-bridge
+  - yyexee/dsh-go
+  - zetaloop/chappie
+  - ziyu-agile/dsh-plugin-skydive-launcher
 
 - **Removed: 0**
