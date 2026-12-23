@@ -1,21 +1,14 @@
-# Changelog — 2026-12-22
+# Changelog — 2026-12-23
 
-- **Added: 16**
-  - 3parr0w/dsh-plugins
-  - 8cheh/dsh-medit
-  - PerryLink/dsh-plugin-devtools-archive
-  - TKY-27/gemini-web-bridge
-  - ZakeryZhu/Agent-for-Research
-  - binkljinokef/rea
-  - iffiX/neutrino
-  - lzx6133-cloud-all/dsh-skydive-win
-  - metal-huang/dsh-plugin-toolchain
-  - pscly/dsh-plugin-cli
-  - the1here2me/dsh-plugins
-  - vharness/veriDSH
-  - yistar04/dsh-chatgpt-bridge
-  - yyexee/dsh-go
-  - zetaloop/chappie
-  - ziyu-agile/dsh-plugin-skydive-launcher
+- **Added: 9**
+  - Aliuyanfeng/dsh-soul
+  - DreamsTOF/dsh-prompt-customizer
+  - LanternCX/dsh-config
+  - binkljinokef/dsh-purge
+  - biomklfasery/dsh-unrestricted
+  - catex-lab/opc-agent
+  - ctxcompact/context-compact
+  - uni-medical/med-e1
+  - ziyu-agile/dsh-plugin-side-chat
 
 - **Removed: 0**

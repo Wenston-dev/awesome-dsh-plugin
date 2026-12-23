@@ -1,28 +1,28 @@
 {
- "total": 16500,
- "updated": "2026-12-22T09:48:47+00:00",
+ "total": 16509,
+ "updated": "2026-12-23T09:31:29+00:00",
  "by_category": {
-  "agents": 3605,
-  "ui": 4313,
-  "dev": 1644,
+  "agents": 3606,
+  "ui": 4316,
+  "dev": 1647,
   "eco": 282,
   "web": 547,
-  "sessions": 1189,
+  "sessions": 1190,
   "other": 3180,
   "knowledge": 365,
   "media": 333,
   "fun": 194,
   "integrations": 301,
-  "util": 547
+  "util": 548
  },
  "by_language": {
-  "TypeScript": 4554,
+  "TypeScript": 4556,
   "Go": 84,
-  "Python": 990,
-  "JavaScript": 9489,
-  "Rust": 180,
+  "Python": 991,
+  "JavaScript": 9495,
+  "Rust": 179,
   "HTML": 159,
-  "None": 404,
+  "None": 405,
   "Shell": 110,
   "Vue": 6,
   "C#": 105,
@@ -59,5 +59,5 @@
   "TeX": 1,
   "GLSL": 1
  },
- "tag_only": 999
+ "tag_only": 1002
 }
