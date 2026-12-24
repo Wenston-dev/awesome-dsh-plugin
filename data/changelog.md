@@ -1,14 +1,35 @@
-# Changelog — 2026-12-23
+# Changelog — 2026-12-24
 
-- **Added: 9**
-  - Aliuyanfeng/dsh-soul
-  - DreamsTOF/dsh-prompt-customizer
-  - LanternCX/dsh-config
-  - binkljinokef/dsh-purge
-  - biomklfasery/dsh-unrestricted
-  - catex-lab/opc-agent
-  - ctxcompact/context-compact
-  - uni-medical/med-e1
-  - ziyu-agile/dsh-plugin-side-chat
+- **Added: 30**
+  - AiLi1337/dsh-plugin-swarm
+  - Atomheart-Father/BOXZ-Office
+  - Cendre-0714/dsh-plugin-sentry
+  - Cyber-SHI/dsh-plugin-whale-butler
+  - Herdeny/awesome-dsh-plugins-2027
+  - Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g
+  - Mervesaputra/plugin-alliance-ampeg-svt-vr
+  - Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e
+  - aishaa2345/2caudio-breeze-2
+  - albertot49/plugin-alliance-vertigo-vsc-2
+  - bharinosha/deepseek-harness-pojia
+  - bonganichavez19/plugin-alliance-vertigo-vsm-3
+  - codefastbuild2000/plugin-alliance-ampeg-svt-3-pro
+  - espressif/esp-gsp
+  - flufy3d/MemKernel
+  - freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc
+  - halldivya/plugin-alliance-brainworx-bx-oberhausen
+  - joranemla/dsh-pojia
+  - liromanov2002/agent-e
+  - lori-luo137/plugin-alliance-maag-eq4
+  - micha3l8/agent-os
+  - mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099
+  - noResign/paboot
+  - omkartei98/fabfilter-pro-ds
+  - putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs
+  - repogreybear1994/plugin-alliance-brainworx-bx-digital-v3
+  - swizardlv/dsh-plugin-intelligent-ui
+  - uos1231234/dsh-plugin-virtuoso-layout
+  - xingrui7878-crypto/LokoSpace-AI-Desktop
+  - zhouxiaoxu0521/dsh-plugin-dingtalk-zhida
 
 - **Removed: 0**
