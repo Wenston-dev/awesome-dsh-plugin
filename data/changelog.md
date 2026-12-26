@@ -1,12 +1,11 @@
-# Changelog — 2026-12-25
+# Changelog — 2026-12-26
 
-- **Added: 7**
-  - ChatCut-Inc/agent-plugin
-  - Darvinini-Xray/dsh-plugin-trace
-  - ParsonByte/DSH-DamPing
-  - Y8962314/dsh-draw-meme
-  - hllsg/dsh-plugins
-  - ihuajiu/dsh-plugin-finder
-  - xingcha-lab/dsh-market-next
+- **Added: 6**
+  - DeadInternetStudios/100x-engineer-skill
+  - PersistentJZH/dsh-cobot
+  - liangmianya/dsh-whaley
+  - liuchang8877/dsh-plugin-anime-director
+  - so1lab/dsh-pet-so1-interactions
+  - stadrape/dsh-my-message-outline
 
 - **Removed: 0**
