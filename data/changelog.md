@@ -1,11 +1,36 @@
-# Changelog — 2026-12-26
+# Changelog — 2026-12-27
 
-- **Added: 6**
-  - DeadInternetStudios/100x-engineer-skill
-  - PersistentJZH/dsh-cobot
-  - liangmianya/dsh-whaley
-  - liuchang8877/dsh-plugin-anime-director
-  - so1lab/dsh-pet-so1-interactions
-  - stadrape/dsh-my-message-outline
+- **Added: 549**
+  - 0Sakura721/dsh-qqmail
+  - 0xDaj/dsh-amdkey
+  - 1120370331/dsh-frontend-review
+  - 1575088/dsh-bridge-market
+  - 1690834643/dsh-usage-dashboard
+  - 1843970078/xiaomeng-dsh-skill-jnkgg
+  - 311miaowa/DSH-File-Hub
+  - 344272586-sketch/dsh-pet-qqmusic
+  - 345420242/dsh-commandcode-usage-inline
+  - 3588834014-del/bilibili-note-plugin
+  - 4444Hao/dsh-codefall
+  - 456erddgr/dsh-lag-guard
+  - 502399493zjw-lgtm/dsh-codex-shared-pool
+  - 5wanbao0/chaoxing-watch
+  - 60777flowers/dsh-equity-diligence
+  - 6ch3oh/dsh-robomaster-boot
+  - 773Archer/dsh-deepseek-mcp
+  - 81502063-dev/dsh-3min
+  - A-2788553793/dsh-song-id
+  - AIcivilization/dsh-tingdong
+  - ARSADM7/termux-deepseek-harness
+  - Aclguh/dsh-web-close
+  - AhaCrazy/dsh-stock-quotes
+  - AiLunSin/dsh-swarm
+  - Aicksion/dsh-clean-desktop-shell-pro
+  - AlaIchhe/dsh-qwenwork-connect
+  - Altermoe/fluent2-design-skills
+  - Ariesheepy/video-craft
+  - AristotleAsborg/repo-autopilot-plugin
+  - Army1900/dsh-e2e-dev-sdd
+  - … and 519 more
 
 - **Removed: 0**
