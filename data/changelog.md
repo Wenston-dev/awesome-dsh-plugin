@@ -1,17 +1,19 @@
-# Changelog — 2026-12-29
+# Changelog — 2026-12-30
 
-- **Added: 12**
-  - 4x1ons/dsh-plugin-update-center
-  - GrapeCityXA/dsh-plugin-spreadjs-editor
-  - LetheChen/AgentOps-DSH-plugins
-  - Phoeky/dsh-llm-detector
-  - TNJ2026/dsh-plugin-agent-plus
-  - Wraithborn/lingjie-agent-hub
-  - femnn/dsh-plugin-yangmao
-  - hsr0719/dsh-plugin-memory-bridge
-  - liangzz1998/dsh-doubao-bridge
-  - liwuhou/dsh-plugin-pet-cursor
-  - misakadengdeng/DSH-ParallaxWish
-  - thefirmStone/dsh-plugin-basalt
+- **Added: 14**
+  - Arata08/dsh-vibe-study
+  - GammaExpansion/delegate-plugin
+  - LarryE135/fl-bash
+  - Tsinswreng/DshPlugin
+  - YardonYan/dsh-plugin-netease-lyrics
+  - ayu-node/dsh-plugin-antigravity-acp
+  - c1660181647-hash/freecode2api
+  - conafun/dsh-plugin-uisfx
+  - juninmd/dsh-plugins
+  - koneq2026-eng/dsh-plugins
+  - rangwea/nicetool
+  - vostride/vostride
+  - worryzyy/dsh-plugin-douyin-interest-card
+  - zerodegress/dsh-plugins
 
 - **Removed: 0**
