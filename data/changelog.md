@@ -1,19 +1,12 @@
-# Changelog — 2026-12-30
+# Changelog — 2026-12-31
 
-- **Added: 14**
-  - Arata08/dsh-vibe-study
-  - GammaExpansion/delegate-plugin
-  - LarryE135/fl-bash
-  - Tsinswreng/DshPlugin
-  - YardonYan/dsh-plugin-netease-lyrics
-  - ayu-node/dsh-plugin-antigravity-acp
-  - c1660181647-hash/freecode2api
-  - conafun/dsh-plugin-uisfx
-  - juninmd/dsh-plugins
-  - koneq2026-eng/dsh-plugins
-  - rangwea/nicetool
-  - vostride/vostride
-  - worryzyy/dsh-plugin-douyin-interest-card
-  - zerodegress/dsh-plugins
+- **Added: 7**
+  - Sunlight-Bulling/dsh-plugins
+  - bumoyu1/550W-MOSS-Live
+  - heenljy/tan-memory
+  - lingsmallcoder/YG
+  - liuchang8877/dsh-plugin-sash-dexter
+  - oxylabs/web-api-mcp
+  - zzz178493/gpt-pojia
 
 - **Removed: 0**
