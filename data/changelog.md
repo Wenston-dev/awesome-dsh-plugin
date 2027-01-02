@@ -1,18 +1,17 @@
-# Changelog — 2027-01-01
+# Changelog — 2027-01-02
 
-- **Added: 13**
-  - 12lai12/dsh-plugin-doc-work
-  - BeyondThePavilion/dsh-plugin-ssh
-  - CarpSec/oh-my-dsh-ctf
-  - PerryLink/dsh-skill-graft
-  - ccoalm/ccl-skills
-  - everyinfra/everyinfra-agent-plugins
-  - hyy124871/dsh-plugin-local-llm
-  - lili-luo/aicoding-cookbook
-  - lokospace-ai/LokoSpace-AI-Desktop
-  - luxiangyi1203/dsh-plugin-sidebar-shelf
-  - qujinting/dsh-plugins
-  - unhuman1146/dsh-x
-  - zzz178493/chao-toolbox
+- **Added: 12**
+  - 0xtangping/dsh-enterprise-hub
+  - Btluo1/ccb
+  - CuiMeow/dsh-plugin-preemptive-reply
+  - Lob0Garou/dsh-bugbounty-skills
+  - NeuroAIHub/BrainPilot
+  - PolyPilot-Lab/dsh-edu
+  - lyychidadiao/dsh-plugin-infinity-max
+  - minglala/dsh-plugins
+  - muchengracedriver/awesome-requirements-writer
+  - nishuod/dsh-plugin-virtual-desktop
+  - terminalworld/OpenRUA
+  - wbohui123-sys/blueprint
 
 - **Removed: 0**
